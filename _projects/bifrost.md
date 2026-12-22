@@ -4,7 +4,7 @@ title: Bifrost
 description: Multi-language static analysis that gives coding agents and developer tools a structural view of real repositories, even when the code does not build.
 importance: 2
 category: open source
-contribution: Primary developer
+contribution: One of the primary developers
 github: https://github.com/BrokkAi/bifrost
 ---
 

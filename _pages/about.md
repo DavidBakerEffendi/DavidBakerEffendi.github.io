@@ -46,4 +46,6 @@ From 2022 to June 2025, I applied that research at [Whirly Labs](https://whirlyl
 
 Since 2025, I have been bringing those lessons to AI-assisted software engineering at [SlopCop](https://slopcop.com). SlopCop and Bifrost connect my work in static analysis and program verification to practical code review: finding a suspicious pattern in a change, checking the evidence, and helping people and coding agents make a useful fix.
 
+In late 2026 I also took over SlopCop's production operations, so I now run the service as well as build it.
+
 I remain connected to Stellenbosch University as a visiting lecturer and postgraduate co-supervisor in static program analysis.

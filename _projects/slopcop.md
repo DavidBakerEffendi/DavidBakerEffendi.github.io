@@ -4,7 +4,7 @@ title: SlopCop
 description: An online static analysis tool that runs incremental, diff-based checks on code changes, backed by static-analysis evidence and bounded deeper AI review.
 importance: 1
 category: software
-contribution: Primary developer
+contribution: One of the primary developers
 ---
 
 SlopCop is an online static analysis tool that checks code incrementally. Each check takes a change as a diff against the commit it builds on, so SlopCop examines what changed, in context, instead of re-reviewing the whole repository. Checks run from the `slopcop` CLI or through its MCP server, so coding agents can check their own work before handing it back. SlopCop never executes repository code, runs builds, or installs dependencies.

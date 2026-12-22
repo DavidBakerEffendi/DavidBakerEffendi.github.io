@@ -14,14 +14,37 @@
     - title: Senior Software Engineer (Remote)
       institution: <a href="https://slopcop.com">SlopCop</a>, Austin, Texas, USA
       year: Since 2025
+      description:
+        - Develop Bifrost's multi-language static analysis, including taint tracking and typestate analysis, and the rule packs built on it.
+        - Build SlopCop's incremental checks, which bring that analysis to code changes, the command line, and coding agents.
+        - Took over production operations in late 2026, covering AWS EKS, Prometheus and Grafana monitoring, and PagerDuty on-call. Cut 90th-percentile queue waits from nearly three minutes to under a second.
 
     - title: Visiting Lecturer
       institution: University of Stellenbosch, Stellenbosch, South Africa
       year: Since 2025
+      description:
+        - Taught <a href="/teaching/">software verification and analysis, and vulnerability discovery</a>, with a focus on static analysis, software testing, and secure code review.
+        - Co-supervised Joshua Steytler's master's thesis on source code plagiarism detection, submitted in 2026, and co-authored the resulting <a href="https://doi.org/10.3233/aise260033">workshop paper</a> (Intelligent Environments 2026).
 
     - title: Chief Scientific Officer
       institution: Whirly Labs (Pty) Ltd., Cape Town
       year: 2023 - 2025
+      description:
+        - Led research and development of program-analysis tools used by internal penetration testers and external clients, including SAST vendors.
+        - Built custom static-analysis solutions for companies on top of <a href="/projects/joern.html">Joern</a>.
+        - Developed Joern itself, with work on JVM bytecode, Python, JavaScript, and Ruby frontends, type recovery, and program slicing.
+        - Co-authored papers on <a href="https://arxiv.org/abs/2506.06247">scalable taint tracking</a> (SOAP 2025) and <a href="https://arxiv.org/abs/2310.00673">learned type inference for dataflow analysis</a> (ESORICS 2023).
+        - Presented at BSides Cape Town on <a href="https://www.youtube.com/watch?v=8qo0ZGK0tt0">Java deserialization gadget chains</a> (2023) and <a href="https://whirlylabs.com/research/bsides2024.pdf">large-scale exploitation of GitHub workflow files</a> (2024).
+
+- title: Languages and Tools
+  type: map
+  contents:
+    - name: SlopCop
+      value: Java, Rust, Go, TypeScript
+    - name: Whirly Labs
+      value: Scala, TypeScript
+    - name: Agentic development
+      value: Claude Code and Codex, used heavily for my Rust, Go, and TypeScript work at SlopCop, with agentic code review through SlopCop itself
 
 - title: Education
   type: time_table
@@ -65,9 +88,9 @@
 - title: Software Projects
   type: time_table
   contents:
-    - title: <a href="/projects/slopcop.html">SlopCop</a> Primary developer of the online static analysis tool for incremental, diff-based code checks.
+    - title: <a href="/projects/slopcop.html">SlopCop</a> One of the primary developers of the online static analysis tool for incremental, diff-based code checks.
       year: Current
-    - title: <a href="/projects/bifrost.html">Bifrost</a> Primary developer of multi-language static analysis for coding agents.
+    - title: <a href="/projects/bifrost.html">Bifrost</a> One of the primary developers of multi-language static analysis for coding agents.
       year: Since 2025
     - title: <a href="/projects/anvil.html">Anvil</a> Active contributor to <a href="https://slopcop.com">SlopCop</a>'s reusable ACP agent backend.
       year: Since 2025
