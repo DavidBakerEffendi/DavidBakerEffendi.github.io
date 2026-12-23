@@ -52,4 +52,4 @@ Since 2025, I have been bringing those lessons to AI-assisted software engineeri
 
 In late 2026 I also took over SlopCop's production operations, so I now run the service as well as build it.
 
-I remain connected to Stellenbosch University as a visiting lecturer and postgraduate co-supervisor in static program analysis.
+I remain connected to Stellenbosch University as a graduate research fellow, co-supervising postgraduate work in static program analysis.

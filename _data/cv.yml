@@ -19,17 +19,19 @@
         - Build SlopCop's incremental checks, which bring that analysis to code changes, the command line, and coding agents.
         - Took over production operations in late 2026, covering AWS EKS, Prometheus and Grafana monitoring, and PagerDuty on-call. Cut 90th-percentile queue waits from nearly three minutes to under a second.
 
-    - title: Visiting Lecturer
+    - title: Graduate Research Fellow, previously Visiting Lecturer
       institution: University of Stellenbosch, Stellenbosch, South Africa
       year: Since 2025
       description:
+        - Visiting Lecturer in 2025, then Graduate Research Fellow from August 2025.
         - Taught <a href="/teaching/">software verification and analysis, and vulnerability discovery</a>, with a focus on static analysis, software testing, and secure code review.
         - Co-supervised Joshua Steytler's master's thesis on source code plagiarism detection, submitted in 2026, and co-authored the resulting <a href="https://doi.org/10.3233/aise260033">workshop paper</a> (Intelligent Environments 2026).
 
-    - title: Chief Scientific Officer
+    - title: Chief Scientific Officer, previously Director of R&D
       institution: Whirly Labs (Pty) Ltd., Cape Town
       year: 2023 - 2025
       description:
+        - Became Chief Scientific Officer in December 2024.
         - Led research and development of program-analysis tools used by internal penetration testers and external clients, including SAST vendors.
         - Built custom static-analysis solutions for companies on top of <a href="/projects/joern.html">Joern</a>.
         - Developed Joern itself, with work on JVM bytecode, Python, JavaScript, and Ruby frontends, type recovery, and program slicing.
