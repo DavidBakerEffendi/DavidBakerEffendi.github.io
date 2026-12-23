@@ -15,7 +15,7 @@
       institution: <a href="https://slopcop.com">SlopCop</a>, Austin, Texas, USA
       year: Since 2025
       description:
-        - Develop Bifrost's multi-language static analysis, including taint tracking and typestate analysis, and the rule packs built on it.
+        - Develop Bifrost's multi-language static analysis, which combines syntax, control flow, and data flow in the style of a code property graph, including taint tracking, typestate analysis, and the rule packs built on it.
         - Build SlopCop's incremental checks, which bring that analysis to code changes, the command line, and coding agents.
         - Took over production operations in late 2026, covering AWS EKS, Prometheus and Grafana monitoring, and PagerDuty on-call. Cut 90th-percentile queue waits from nearly three minutes to under a second.
 
@@ -36,9 +36,11 @@
         - Co-authored papers on <a href="https://arxiv.org/abs/2506.06247">scalable taint tracking</a> (SOAP 2025) and <a href="https://arxiv.org/abs/2310.00673">learned type inference for dataflow analysis</a> (ESORICS 2023).
         - Presented at BSides Cape Town on <a href="https://www.youtube.com/watch?v=8qo0ZGK0tt0">Java deserialization gadget chains</a> (2023) and <a href="https://whirlylabs.com/research/bsides2024.pdf">large-scale exploitation of GitHub workflow files</a> (2024).
 
-- title: Languages and Tools
+- title: Technical Skills
   type: map
   contents:
+    - name: Program analysis
+      value: Code property graphs (CPG), control-flow graphs (CFG), data and program dependence graphs (DDG, PDG), taint tracking, typestate analysis, program slicing
     - name: SlopCop
       value: Java, Rust, Go, TypeScript
     - name: Whirly Labs

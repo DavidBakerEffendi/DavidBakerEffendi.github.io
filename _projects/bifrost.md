@@ -24,6 +24,8 @@ The same analysis engine is available through:
 
 Bifrost maps language-specific syntax into Rune IR, a normalized representation that supports portable structural queries. Semantic relationships such as usages, imports, declaration ownership, and type hierarchies are indexed or constructed on demand when a query requests them.
 
+The overall design is shaped like a [code property graph](/projects/joern.html): syntax, control flow, calls, and data flow are layers that an analysis can combine. Bifrost derives them on demand and does not store them as one physical graph.
+
 This Rune Query Language expression selects each indexed declaration that encloses a call to a function named `audit`:
 
 ```lisp

@@ -31,6 +31,8 @@ Static checks surface leads; deeper AI review examines the surrounding code and 
 
 Underneath SlopCop is [Bifrost](https://github.com/BrokkAi/bifrost), the open-source, multi-language static-analysis toolbox I also develop. It gives coding agents and developer tools a structural view of unbuilt or partially broken repositories, including mixed-language workspaces. The engine is available as a Rust crate, MCP server, LSP, CLI, and Python client, with queries for code structure and relationships such as usages, imports, and type hierarchies.
 
+Bifrost's analysis is shaped like a code property graph (CPG): syntax, control flow, calls, and data flow are layers that an analysis can combine. Instead of building one large graph up front, Bifrost derives the layers it needs on demand.
+
 <div class="homepage-cta" aria-label="SlopCop and Bifrost resources">
   <a class="btn btn-outline-primary" href="https://slopcop.com">Try SlopCop</a>
   <a class="btn btn-outline-primary" href="https://github.com/BrokkAi/bifrost">Bifrost source</a>
@@ -41,6 +43,8 @@ Underneath SlopCop is [Bifrost](https://github.com/BrokkAi/bifrost), the open-so
 ## How I got here
 
 I came to coding agents through program analysis. My PhD at [Stellenbosch University](https://www.sun.ac.za/english/pgstudies/Pages/Science/Computer-Science.aspx) explored how language-agnostic representations, graph backends, and parallel processing could make static analysis more practical at repository scale. Along the way, I maintained [Plume](/projects/plume.html) and contributed to [Joern](/projects/joern.html), working directly with the opportunities and limitations of code property graphs.
+
+A code property graph joins a program's syntax tree, control-flow graph (CFG), and program dependence graph (PDG), so one query can cross all three. The CFG gives the order in which code can run. The PDG adds data dependences (the DDG), which show where a value travels, and control dependences, which show the conditions that decide whether code runs. Together they let an analysis follow untrusted input to a dangerous call and see which checks stand in the way.
 
 From 2022 to June 2025, I applied that research at [Whirly Labs](https://whirlylabs.com), leading the development of tailored static-analysis systems for clients. That work shifted my focus from analysis as a research artifact toward code intelligence as dependable product infrastructure: tools that must remain useful on large, evolving, and occasionally broken codebases.
 
